@@ -1,3 +1,5 @@
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTptOXliN296bDVqa281YnJq@[2001:41d0:701:1100::b4b7]:8080?type=tcp#Sausage-SS-IPv6
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp0NXZ5ODJueXBmd2t1MTJm@[2001:41d0:404:200::3015]:8080?type=tcp#Ratatouille-SS-IPv6
 vless://3f734801-dacb-418f-b1e7-340427940c77@ipf4.justrouting.sbs:443?encryption=none&type=xhttp&mode=auto&host=inbar-zendegi-n.global.ssl.fastly.net&path=%2Fdl%3Fed%3D2560&security=tls&fp=chrome&sni=office.net&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e#Germany%F0%9F%87%A9%F0%9F%87%AA%23251
 vless://3f734801-dacb-418f-b1e7-340427940c77@gcore.com:443?encryption=none&type=ws&host=app1.gptban.com&path=%2Fdl&security=tls&fp=chrome&sni=gcore.com&pcs=2f46da1aa616ddbabd59b4ddd2338505dd0c0ed52fbabac6fa3eedc14117a06b#Finland%F0%9F%87%AB%F0%9F%87%AE%23511
 hysteria2://3f734801-dacb-418f-b1e7-340427940c77@88.198.106.1:37821?obfs=salamander&obfs-password=OGQ5N2MyNjFlMzY2NGMyZA%3D%3D&sni=thua-adw3-cdn.gptban.com#Germany%F0%9F%87%A9%F0%9F%87%AA%23461
