@@ -1,1 +1,5 @@
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTptOXliN296bDVqa281YnJq@[2001:41d0:701:1100::b4b7]:8080?type=tcp#Sausage-SS-IPv6
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTptOXliN296bDVqa281YnJq@[2001:41d0:701:1100::b4b7]:8080?type=tcp#SaS-v6
+vless://52b5346d-794b-4638-a988-58e4221866b0@zr.wiki:443?encryption=mlkem768x25519plus.native.0rtt.N1YARVQLfhGHkJqK_JWjqchjZ8t6HyP0_9YWmYw47n4&security=tls&sni=zr.wiki&fp=firefox&type=httpupgrade&host=d2h.ircloud.space&path=%2Fup#AMIN-E1
+vless://52b5346d-794b-4638-a988-58e4221866b0@tools.4i4u.com:443?encryption=mlkem768x25519plus.native.0rtt.N1YARVQLfhGHkJqK_JWjqchjZ8t6HyP0_9YWmYw47n4&security=tls&sni=tools.4i4u.com&fp=firefox&type=httpupgrade&host=d2h.ircloud.space&path=%2Fup#AMIN-E2
+vless://52b5346d-794b-4638-a988-58e4221866b0@zr.wiki:443?encryption=mlkem768x25519plus.native.0rtt.KsGEVLjeBylKviGS5FG4vzs0uqsPpJMG1h7gjBaKIG4&security=tls&sni=zr.wiki&fp=chrome&alpn=http%2F1.1&type=ws&host=d2w.ircloud.space&path=%2Fcss#AMIN-E3
+vless://52b5346d-794b-4638-a988-58e4221866b0@tools.4i4u.com:443?encryption=mlkem768x25519plus.native.0rtt.KsGEVLjeBylKviGS5FG4vzs0uqsPpJMG1h7gjBaKIG4&security=tls&sni=tools.4i4u.com&fp=chrome&alpn=http%2F1.1&type=ws&host=d2w.ircloud.space&path=%2Fcss#AMIN-E4
