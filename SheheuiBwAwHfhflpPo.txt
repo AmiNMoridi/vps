@@ -1,3 +1,4 @@
 vless://52a446b0-e15c-482d-9b84-ff8df5a858e8@uk-lon.shortlinkhost.com:443?encryption=none&type=xhttp&mode=auto&extra=%7B%22xPaddingBytes%22%3A%22100-1000%22%7D&security=reality&fp=ios&sni=aparat.com&pbk=jSe9rFHiJzvwGHDJDWs4nu5B3o5MpMFhgpcjjBOoB3c&sid=fb56c9b279386606#%F0%9F%87%AE%F0%9F%87%B7%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20-%20%D8%AA%D8%A7%D9%86%D9%84%20-%20(x2)%20(No%20Ads)
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTptdnR2Y3RjbXl6emU1YWd6@[2607:5300:229:bd1::1]:8080?type=tcp#Beaver-SS-IPv6
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToxZnduYW51eWx3emMzbmNs@[2607:5300:205:200::8aeb]:8080?type=tcp#Maple-SS-IPv6
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTptdnR2Y3RjbXl6emU1YWd6@[2607:5300:229:bd1::1]:8080?type=tcp#Beaver
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToxZnduYW51eWx3emMzbmNs@[2607:5300:205:200::8aeb]:8080?type=tcp#Maple
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0=@3.8.116.72:443
