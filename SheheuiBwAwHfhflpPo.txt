@@ -6,3 +6,4 @@ ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToxZnduYW51eWx3emMzbmNs@[2607:5300:205:200::8a
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo4MTdmczF1NTVsb2x4bjBw@[2001:41d0:2005:100::f53]:8080?type=tcp#Milan
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTptOXliN296bDVqa281YnJq@[2001:41d0:701:1100::b4b7]:8080?type=tcp#Sausage
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp6dTd5ZmEyd21xOGh0bHFv@15.235.57.6:8080
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTozdHJoYXd4eXRleDZnajkz@57.129.138.142:8080
