@@ -7,3 +7,4 @@ ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo4MTdmczF1NTVsb2x4bjBw@[2001:41d0:2005:100::f
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTptOXliN296bDVqa281YnJq@[2001:41d0:701:1100::b4b7]:8080?type=tcp#Sausage
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp6dTd5ZmEyd21xOGh0bHFv@15.235.57.6:8080
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTozdHJoYXd4eXRleDZnajkz@57.129.138.142:8080
+vless://b538377e-c372-414d-bd02-becfed21852f@162.159.249.219:443?encryption=none&type=ws&host=shazam.wbciran.com&path=%2F5z0Eo7M&security=tls&fp=chrome&sni=shazam.wbciran.com#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20Lygos
